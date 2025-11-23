@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* Design Tokens */
+:root {
+  --background: #0a0e27;
+  --background-secondary: #111829;
+  --foreground: #e8eef5;
+  --accent-primary: #00d9ff;
+  --accent-secondary: #7c3aed;
+  --accent-tertiary: #ec4899;
+  --text-muted: #a0aec0;
+  --border: #1e293b;
+}
+
+@theme {
+  --color-background: rgb(10 14 39);
+  --color-background-secondary: rgb(17 24 41);
+  --color-foreground: rgb(232 238 245);
+  --color-accent-primary: rgb(0 217 255);
+  --color-accent-secondary: rgb(124 58 237);
+  --color-accent-tertiary: rgb(236 72 153);
+  --color-text-muted: rgb(160 174 192);
+  --color-border: rgb(30 41 59);
+}
+
+* {
+  @apply scroll-smooth;
+}
+
+/* Smooth scrolling behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-background;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-accent-primary rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-accent-secondary;
+}
